@@ -1,0 +1,14 @@
+# Archivos y carpetas generados por el pipeline
+Actividad5/out/
+Actividad5/dist/
+Actividad5/logs/
+Actividad5/evidencia/
+
+# Archivos temporales de los ejercicios
+Actividad5/Makefile_bad
+Actividad5/app1.tar.gz
+Actividad5/app2.tar.gz
+
+# Caches de Python
+**/__pycache__/
+.ruff_cache
