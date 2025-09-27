@@ -1,0 +1,6 @@
+SO: Linux aarons-computer 6.8.0-83-generic #83~22.04.1-Ubuntu
+Shell: GNU bash, version 5.1.16
+Make: GNU Make 4.3
+Python: Python 3.10.12
+Tar: tar (GNU tar) 1.34
+SHA256: sha256sum (GNU coreutils) 8.32
